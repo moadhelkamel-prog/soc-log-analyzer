@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Rapports générés par l'analyseur
+rapport.json
+rapport.csv
+*.report.json
+*.report.csv
+
+# Fichiers de logs réels : ne jamais versionner de vrais logs
+*.log
+!samples/auth_sample.log
+
+# Éditeurs / système
+.vscode/
+.idea/
+.DS_Store

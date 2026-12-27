@@ -1,0 +1,28 @@
+# FICHIER D'EXEMPLE 100 % SYNTHÉTIQUE - données inventées pour la démonstration.
+# Aucun vrai serveur, aucun vrai utilisateur, aucun vrai mot de passe.
+# Les adresses IP utilisent les plages réservées à la documentation
+# (RFC 5737) : 192.0.2.0/24 et 203.0.113.0/24. Elles ne correspondent
+# à aucune machine réelle.
+# Contenu : quelques connexions normales, une petite série d'échecs sous
+# le seuil d'alerte, et une rafale de force brute (203.0.113.45).
+Dec 27 09:02:11 serveur sshd[1201]: Accepted password for moadh from 192.0.2.10 port 51022 ssh2
+Dec 27 09:15:40 serveur sshd[1210]: Failed password for moadh from 192.0.2.10 port 51087 ssh2
+Dec 27 09:16:03 serveur sshd[1212]: Accepted password for moadh from 192.0.2.10 port 51091 ssh2
+Dec 27 10:03:27 serveur sshd[1230]: Accepted password for deploy from 192.0.2.25 port 51240 ssh2
+Dec 27 10:40:12 serveur sshd[1241]: Failed password for invalid user oracle from 203.0.113.99 port 41001 ssh2
+Dec 27 10:40:29 serveur sshd[1241]: Failed password for root from 203.0.113.99 port 41002 ssh2
+Dec 27 10:41:05 serveur sshd[1243]: Failed password for admin from 203.0.113.99 port 41003 ssh2
+Dec 27 11:20:05 serveur sshd[1301]: Invalid user admin from 203.0.113.45 port 42001
+Dec 27 11:20:07 serveur sshd[1301]: Failed password for invalid user admin from 203.0.113.45 port 42001 ssh2
+Dec 27 11:20:19 serveur sshd[1302]: Failed password for root from 203.0.113.45 port 42002 ssh2
+Dec 27 11:20:31 serveur sshd[1303]: Failed password for root from 203.0.113.45 port 42003 ssh2
+Dec 27 11:20:44 serveur sshd[1304]: Invalid user oracle from 203.0.113.45 port 42004
+Dec 27 11:20:46 serveur sshd[1304]: Failed password for invalid user oracle from 203.0.113.45 port 42004 ssh2
+Dec 27 11:21:02 serveur sshd[1305]: Failed password for ubuntu from 203.0.113.45 port 42005 ssh2
+Dec 27 11:21:15 serveur sshd[1306]: Failed password for test from 203.0.113.45 port 42006 ssh2
+Dec 27 11:21:29 serveur sshd[1307]: Failed password for root from 203.0.113.45 port 42007 ssh2
+Dec 27 11:21:41 serveur sshd[1308]: Failed password for root from 203.0.113.45 port 42008 ssh2
+Dec 27 11:21:53 serveur sshd[1309]: Failed password for invalid user admin from 203.0.113.45 port 42009 ssh2
+Dec 27 12:05:18 serveur sshd[1315]: Accepted password for moadh from 192.0.2.10 port 51410 ssh2
+Dec 27 12:30:02 serveur sshd[1320]: Failed password for deploy from 192.0.2.25 port 51501 ssh2
+Dec 27 12:30:26 serveur sshd[1322]: Accepted password for deploy from 192.0.2.25 port 51503 ssh2
